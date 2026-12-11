@@ -1,6 +1,8 @@
 
 clusterTrack <a href="https://ornitho-logics.github.io/clusterTrack/"><img src="man/figures/logo.png" align="right" height="139" alt="clusterTrack website" /></a>
 
+[![CRAN status](https://www.r-pkg.org/badges/version/clusterTrack)](https://CRAN.R-project.org/package=clusterTrack)
+[![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/clusterTrack)](https://CRAN.R-project.org/package=clusterTrack)
 [![pkgdown](https://github.com/ornitho-logics/clusterTrack/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/ornitho-logics/clusterTrack/actions/workflows/pkgdown.yaml)
 [![R-CMD-check](https://github.com/ornitho-logics/clusterTrack/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ornitho-logics/clusterTrack/actions/workflows/R-CMD-check.yaml)
 [![GitHub version](https://img.shields.io/github/r-package/v/ornitho-logics/clusterTrack?label=version)](https://github.com/ornitho-logics/clusterTrack)
@@ -18,6 +20,12 @@ The package is designed for relocation data where animals alternate between loca
 See also [`clusterTrack.Vis`](https://github.com/ornitho-logics/clusterTrack.Vis), the extension package for `clusterTrack`.
 
 ## Installation
+
+Install the released version of `clusterTrack` from [CRAN](https://CRAN.R-project.org/package=clusterTrack) with:
+
+``` r
+install.packages('clusterTrack')
+```
 
 You can install the development versions from GitHub with:
 
