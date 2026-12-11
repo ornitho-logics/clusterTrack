@@ -1,6 +1,10 @@
 clusterTrack [![clusterTrack
 website](reference/figures/logo.png)](https://ornitho-logics.github.io/clusterTrack/)
 
+[![CRAN
+status](https://www.r-pkg.org/badges/version/clusterTrack)](https://CRAN.R-project.org/package=clusterTrack)
+[![CRAN
+downloads](https://cranlogs.r-pkg.org/badges/grand-total/clusterTrack)](https://CRAN.R-project.org/package=clusterTrack)
 [![pkgdown](https://github.com/ornitho-logics/clusterTrack/actions/workflows/pkgdown.yaml/badge.svg?branch=main)](https://github.com/ornitho-logics/clusterTrack/actions/workflows/pkgdown.yaml)
 [![R-CMD-check](https://github.com/ornitho-logics/clusterTrack/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ornitho-logics/clusterTrack/actions/workflows/R-CMD-check.yaml)
 [![GitHub
@@ -27,6 +31,14 @@ See also
 the extension package for `clusterTrack`.
 
 ## Installation
+
+Install the released version of `clusterTrack` from
+[CRAN](https://CRAN.R-project.org/package=clusterTrack) with:
+
+``` r
+
+install.packages('clusterTrack')
+```
 
 You can install the development versions from GitHub with:
 
